@@ -9,7 +9,7 @@
         "@astrojs/react": "^4.2.4",
         "@astrojs/rss": "^4.0.11",
         "@culpritsql/plan-viewer": "^0.9.0",
-        "@culpritsql/plans": "^0.7.3",
+        "@culpritsql/plans": "^0.7.4",
         "astro": "^5.7.10",
         "lucide-react": "^1.16.0",
         "react": "^19.2.0",
@@ -92,7 +92,7 @@
 
     "@culpritsql/plan-viewer": ["@culpritsql/plan-viewer@0.9.0", "", { "dependencies": { "lucide-react": "1.91.0" }, "peerDependencies": { "react": "^18.0.0 || ^19.0.0" } }, "sha512-9hKrXqmTZJu1rbwjGhgD9hWPG4GOHA59UjxoqytoGIq8Vsp2c85ApeD2eUeD5L1pzJgUUmfVhBhTjIin3Zfx6w=="],
 
-    "@culpritsql/plans": ["@culpritsql/plans@0.7.3", "", {}, "sha512-nlaGPq9JxdNy++1nH2YbB+9RwjAOE9FDKluwXywdJId0D/40SnRQ+mIELiMvRsu38TnMgBDmoUyfbg5fg12eKg=="],
+    "@culpritsql/plans": ["@culpritsql/plans@0.7.4", "", {}, "sha512-rZA5DPw9e9Noqjkk8rvDdPZbrHyp0iZ93HR0dneusc+9zyYAFs5OoBMqJsVuAc4eGDYw0yEtJkTu094vEYYRVA=="],
 
     "@emmetio/abbreviation": ["@emmetio/abbreviation@2.3.3", "", { "dependencies": { "@emmetio/scanner": "^1.0.4" } }, "sha512-mgv58UrU3rh4YgbE/TzgLQwJ3pFsHHhCLqY20aJq+9comytTXUDNGG/SMtSeMJdkpxgXSXunBGLD8Boka3JyVA=="],
 

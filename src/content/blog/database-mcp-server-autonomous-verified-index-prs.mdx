@@ -75,7 +75,7 @@ culprit agent triage-warehouse \
   --report shop-schema-snapshot.json \
   --proposed-sql migrations/20261126_cover_orders_status.sql \
   --fail-on high \
-  --format markdown > pr-brief.md
+  --format md > pr-brief.md
 
 # 2. Emit GitHub Code Scanning SARIF for inline PR annotations
 culprit lint-sql shop-schema-snapshot.json \

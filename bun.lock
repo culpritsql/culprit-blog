@@ -8,8 +8,8 @@
         "@astrojs/mdx": "^4.2.4",
         "@astrojs/react": "^4.2.4",
         "@astrojs/rss": "^4.0.11",
-        "@culpritsql/plan-viewer": "^0.16.0",
-        "@culpritsql/plans": "^0.12.4",
+        "@culpritsql/plan-viewer": "^0.16.2",
+        "@culpritsql/plans": "^0.12.6",
         "astro": "^5.7.10",
         "lucide-react": "^1.16.0",
         "react": "^19.2.0",
@@ -90,9 +90,9 @@
 
     "@capsizecss/unpack": ["@capsizecss/unpack@4.0.1", "", { "dependencies": { "fontkitten": "^1.0.3" } }, "sha512-CuNiSqg7+e1cO/GjffyMOm5Tt2jUF9CWHHnvQ/UkqvtkGfHdgwEC0wpmq7fkN3gxwpRnrAN0WzO3vREKmNolMQ=="],
 
-    "@culpritsql/plan-viewer": ["@culpritsql/plan-viewer@0.16.0", "", { "dependencies": { "lucide-react": "1.96.0" }, "peerDependencies": { "react": "^18.0.0 || ^19.0.0" } }, "sha512-mvoyBbytTVCGDhNIcN5SpxiYmun2lJtEIeCn9wXGs1B/RTWppgjFZTYQSJhIuAkeIqXRNs2j+hv4e3XJT6jbXQ=="],
+    "@culpritsql/plan-viewer": ["@culpritsql/plan-viewer@0.16.2", "", { "dependencies": { "lucide-react": "1.97.0" }, "peerDependencies": { "react": "^18.0.0 || ^19.0.0" } }, "sha512-8m2JIpcglXbeXdLDaNQoe+i6Jj/WsH8gY2ZON1SX9IAJ5DcdBgQ8fcuoKYmTMWTNbTOT5UHWYGQX0z6BntLUvQ=="],
 
-    "@culpritsql/plans": ["@culpritsql/plans@0.12.4", "", {}, "sha512-dONq5KYlZ4C3duDcCFHxThXMeGH6zZ1V48bmDz8M0mq9RKr4TIpk3nSpUbe4QPA+X1pyJm28e3bq4R8duo4e2A=="],
+    "@culpritsql/plans": ["@culpritsql/plans@0.12.6", "", {}, "sha512-/bWOz4i80a69dzAUtWDLgFAAYSVhW1a5W5As8eTzZj8L3w20ZLomCPSkchLu7JL3hnFVqMw6SqsSXk9uHlVZPw=="],
 
     "@emmetio/abbreviation": ["@emmetio/abbreviation@2.3.3", "", { "dependencies": { "@emmetio/scanner": "^1.0.4" } }, "sha512-mgv58UrU3rh4YgbE/TzgLQwJ3pFsHHhCLqY20aJq+9comytTXUDNGG/SMtSeMJdkpxgXSXunBGLD8Boka3JyVA=="],
 
@@ -1072,7 +1072,7 @@
 
     "@babel/helper-compilation-targets/semver": ["semver@6.3.2", "", { "bin": { "semver": "bin/semver.js" } }, "sha512-GYrCADwpu6yV5OAvchkQ27Z5wwMxWAEMg5NNWjyHh/5DboFFqbdbvYNIvZouQpxXyeMPoTOh0vdPYKlf0ZswdQ=="],
 
-    "@culpritsql/plan-viewer/lucide-react": ["lucide-react@1.96.0", "", { "peerDependencies": { "@types/react": "*", "react": "^16.5.1 || ^17.0.0 || ^18.0.0 || ^19.0.0" }, "optionalPeers": ["@types/react"] }, "sha512-ctA7nWIg+xWPGZZDZbvoQuwelmaE0jFLu4NDujKRCLvIH49gV7K/IC0ed+B45YeKo3Gxkd7cEnbups/9k07hhw=="],
+    "@culpritsql/plan-viewer/lucide-react": ["lucide-react@1.97.0", "", { "peerDependencies": { "@types/react": "*", "react": "^16.5.1 || ^17.0.0 || ^18.0.0 || ^19.0.0" }, "optionalPeers": ["@types/react"] }, "sha512-2rQUrjTLA4C1kz0u7cG1TqnO01Ys80NhLFv0USPCGLTRc3O4gUkkYuePkyoxC1dxNpx05OiWggv76Wzm1GG5Pw=="],
 
     "@rollup/pluginutils/estree-walker": ["estree-walker@2.0.2", "", {}, "sha512-Rfkk/Mp/DL7JVje3u18FxFujQlTNR2q6QfMSMB7AvCBx91NGj/ba3kCfza0f6dVDbw7YlRf/nDrn7pQrCCyQ/w=="],
 
